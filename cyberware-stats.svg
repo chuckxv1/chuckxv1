@@ -1,70 +1,68 @@
-<svg width="900" height="290" viewBox="0 0 900 290" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="440" viewBox="0 0 900 440" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="panelBg" x1="0" y1="0" x2="900" y2="290" gradientUnits="userSpaceOnUse">
+    <linearGradient id="panelBg" x1="0" y1="0" x2="900" y2="440" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#090a0f"/>
       <stop offset="100%" stop-color="#0f121a"/>
     </linearGradient>
   </defs>
 
-  <rect width="900" height="290" rx="8" fill="url(#panelBg)" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="900" height="440" rx="8" fill="url(#panelBg)" stroke="#30363d" stroke-width="1.5"/>
 
-  <!-- COLUMNA IZQUIERDA: DIAGNÓSTICO DE HABILIDADES TÉCNICAS -->
-  <polygon points="20,15 430,15 445,30 445,275 20,275" fill="#0d1117" stroke="#00f0ff" stroke-width="1.5"/>
-  <rect x="20" y="15" width="410" height="26" fill="#00f0ff" fill-opacity="0.15"/>
-  <text x="35" y="33" fill="#00f0ff" font-family="monospace" font-size="13" font-weight="bold">// RIPPERDOC_DIAGNOSTICS: SKILL_MATRIX</text>
+  <!-- CABECERA DEL PANEL -->
+  <text x="25" y="30" fill="#fcee0a" font-family="monospace" font-size="15" font-weight="bold" letter-spacing="1.5">
+    // INVENTARIO COMPLETO DE CERTIFICACIONES SOLOLEARN (42 MODULOS VERIFICADOS)
+  </text>
+  <line x1="25" y1="42" x2="875" y2="42" stroke="#30363d" stroke-width="1"/>
 
-  <!-- Barra 1: Electrónica & Simulación (Qucs-S / Ngspice) -->
-  <text x="35" y="68" fill="#ffffff" font-family="monospace" font-size="12">ELECTRONICA &amp; SIMULACION (QUCS/SPICE)</text>
-  <text x="385" y="68" fill="#fcee0a" font-family="monospace" font-size="12" font-weight="bold">98%</text>
-  <rect x="35" y="76" width="390" height="10" fill="#161b22" stroke="#30363d"/>
-  <rect x="37" y="78" width="378" height="6" fill="#fcee0a"/>
+  <!-- MÓDULO 1 (ARRIBA IZQUIERDA): SISTEMAS, BAJO NIVEL Y CORE -->
+  <polygon points="25,55 425,55 440,70 440,225 25,225" fill="#0d1117" stroke="#ff0055" stroke-width="1.5"/>
+  <rect x="25" y="55" width="400" height="24" fill="#ff0055" fill-opacity="0.2"/>
+  <text x="38" y="71" fill="#ff0055" font-family="monospace" font-size="12" font-weight="bold">[01] SISTEMAS, HARDWARE &amp; CORE (12 CURSOS)</text>
 
-  <!-- Barra 2: Ingeniería de Sonido & DSP -->
-  <text x="35" y="113" fill="#ffffff" font-family="monospace" font-size="12">INGENIERIA DE SONIDO &amp; SISTEMAS AUDIO</text>
-  <text x="385" y="113" fill="#00f0ff" font-family="monospace" font-size="12" font-weight="bold">95%</text>
-  <rect x="35" y="121" width="390" height="10" fill="#161b22" stroke="#30363d"/>
-  <rect x="37" y="123" width="365" height="6" fill="#00f0ff"/>
+  <text x="38" y="98" fill="#e6edf3" font-family="monospace" font-size="11.5">● C  |  Introduction to C  |  C Intermediate</text>
+  <text x="38" y="120" fill="#e6edf3" font-family="monospace" font-size="11.5">● C++  |  Introduction to C++  |  C++ Intermediate</text>
+  <text x="38" y="142" fill="#e6edf3" font-family="monospace" font-size="11.5">● C#  |  Introduction to C#  |  C# Intermediate</text>
+  <text x="38" y="164" fill="#e6edf3" font-family="monospace" font-size="11.5">● Java  |  Introduction to Java  |  Java Intermediate</text>
+  <text x="38" y="186" fill="#00f0ff" font-family="monospace" font-size="11.5">● Go  |  Kotlin  |  Swift 4  |  Ruby</text>
+  <text x="38" y="210" fill="#8b949e" font-family="monospace" font-size="10.5">&gt; NIVEL DE COMPILACION: MAESTRIA MULTIPLATAFORMA [100%]</text>
 
-  <!-- Barra 3: Python & Scripting -->
-  <text x="35" y="158" fill="#ffffff" font-family="monospace" font-size="12">PYTHON CORE &amp; AUTOMATIZACION</text>
-  <text x="385" y="158" fill="#ff0055" font-family="monospace" font-size="12" font-weight="bold">88%</text>
-  <rect x="35" y="166" width="390" height="10" fill="#161b22" stroke="#30363d"/>
-  <rect x="37" y="168" width="340" height="6" fill="#ff0055"/>
+  <!-- MÓDULO 2 (ARRIBA DERECHA): PYTHON, DATA SCIENCE & IA -->
+  <polygon points="460,55 875,55 875,210 860,225 460,225" fill="#0d1117" stroke="#fcee0a" stroke-width="1.5"/>
+  <rect x="460" y="55" width="415" height="24" fill="#fcee0a" fill-opacity="0.2"/>
+  <text x="473" y="71" fill="#fcee0a" font-family="monospace" font-size="12" font-weight="bold">[02] PYTHON, DATA SCIENCE &amp; IA (10 CURSOS)</text>
 
-  <!-- Barra 4: C++ / Microcontroladores / Web -->
-  <text x="35" y="203" fill="#ffffff" font-family="monospace" font-size="12">C++ / JAVASCRIPT / SQL / HTML5</text>
-  <text x="385" y="203" fill="#00ff66" font-family="monospace" font-size="12" font-weight="bold">82%</text>
-  <rect x="35" y="211" width="390" height="10" fill="#161b22" stroke="#30363d"/>
-  <rect x="37" y="213" width="315" height="6" fill="#00ff66"/>
+  <text x="473" y="98" fill="#e6edf3" font-family="monospace" font-size="11.5">● Python Developer (Career Path Completo)</text>
+  <text x="473" y="120" fill="#e6edf3" font-family="monospace" font-size="11.5">● Python Core  |  Python for Beginners  |  Intro to Python</text>
+  <text x="473" y="142" fill="#e6edf3" font-family="monospace" font-size="11.5">● Data Science  |  Coding for Data (Career Path)</text>
+  <text x="473" y="164" fill="#e6edf3" font-family="monospace" font-size="11.5">● Machine Learning  |  ML for Beginners</text>
+  <text x="473" y="186" fill="#00ff66" font-family="monospace" font-size="11.5">● SQL  |  Introduction to SQL  |  SQL Intermediate</text>
+  <text x="473" y="210" fill="#8b949e" font-family="monospace" font-size="10.5">&gt; NIVEL DE ANALISIS NEURONAL: OPTIMIZADO [100%]</text>
 
-  <text x="35" y="253" fill="#8b949e" font-family="monospace" font-size="11">&gt; ESTADO NEURONAL: SIN SOBRECARGA TERMICA [OK]</text>
+  <!-- MÓDULO 3 (ABAJO IZQUIERDA): WEB FULL-STACK & FRAMEWORKS -->
+  <polygon points="25,245 440,245 440,400 425,415 25,415" fill="#0d1117" stroke="#00f0ff" stroke-width="1.5"/>
+  <rect x="25" y="245" width="415" height="24" fill="#00f0ff" fill-opacity="0.2"/>
+  <text x="38" y="261" fill="#00f0ff" font-family="monospace" font-size="12" font-weight="bold">[03] WEB FULL-STACK &amp; FRAMEWORKS (17 CURSOS)</text>
 
-  <!-- COLUMNA DERECHA: LOGROS SOLOLEARN -->
-  <polygon points="465,15 880,15 880,260 865,275 465,275" fill="#0d1117" stroke="#ff0055" stroke-width="1.5"/>
-  <rect x="465" y="15" width="415" height="26" fill="#ff0055" fill-opacity="0.15"/>
-  <text x="480" y="33" fill="#ff0055" font-family="monospace" font-size="13" font-weight="bold">// SOLOLEARN_TROPHIES [ID: 10438625]</text>
+  <text x="38" y="288" fill="#e6edf3" font-family="monospace" font-size="11.5">● Web Development  |  Front-end for Beginners</text>
+  <text x="38" y="310" fill="#e6edf3" font-family="monospace" font-size="11.5">● HTML  |  Intro to HTML  |  CSS  |  Intro to CSS</text>
+  <text x="38" y="332" fill="#e6edf3" font-family="monospace" font-size="11.5">● JavaScript  |  Intro to JS  |  JS Intermediate</text>
+  <text x="38" y="354" fill="#fcee0a" font-family="monospace" font-size="11.5">● React + Redux  |  Angular  |  Angular + NestJS</text>
+  <text x="38" y="376" fill="#e6edf3" font-family="monospace" font-size="11.5">● PHP  |  jQuery  |  Coding Foundations  |  Tech for Everyone</text>
+  <text x="38" y="400" fill="#8b949e" font-family="monospace" font-size="10.5">&gt; DESPLIEGUE DE INTERFACES DE RED: OPERATIVO [100%]</text>
 
-  <!-- Trofeo 1 -->
-  <polygon points="495,55 510,63 510,80 495,88 480,80 480,63" fill="#fcee0a" fill-opacity="0.2" stroke="#fcee0a" stroke-width="1.5"/>
-  <text x="490" y="76" fill="#fcee0a" font-family="monospace" font-size="13" font-weight="bold">01</text>
-  <text x="525" y="69" fill="#fcee0a" font-family="monospace" font-size="13" font-weight="bold">RACHA DE CONEXION ACTIVA</text>
-  <text x="525" y="85" fill="#c9d1d9" font-family="monospace" font-size="11">Entrenamiento diario continuo sin desconexion.</text>
+  <!-- MÓDULO 4 (ABAJO DERECHA): HARDWARE LAB & TROFEOS -->
+  <polygon points="460,245 860,245 875,260 875,415 460,415" fill="#0d1117" stroke="#00ff66" stroke-width="1.5"/>
+  <rect x="460" y="245" width="400" height="24" fill="#00ff66" fill-opacity="0.2"/>
+  <text x="473" y="261" fill="#00ff66" font-family="monospace" font-size="12" font-weight="bold">[04] DIAGNOSTICO DE INGENIERIA &amp; TROFEOS</text>
 
-  <!-- Trofeo 2 -->
-  <polygon points="495,108 510,116 510,133 495,141 480,133 480,116" fill="#00f0ff" fill-opacity="0.2" stroke="#00f0ff" stroke-width="1.5"/>
-  <text x="490" y="129" fill="#00f0ff" font-family="monospace" font-size="13" font-weight="bold">02</text>
-  <text x="525" y="122" fill="#00f0ff" font-family="monospace" font-size="13" font-weight="bold">CAZADOR DE BUGS (CODE COACH)</text>
-  <text x="525" y="138" fill="#c9d1d9" font-family="monospace" font-size="11">Resolucion de algoritmos y desafios logicos.</text>
+  <text x="473" y="288" fill="#fcee0a" font-family="monospace" font-size="12" font-weight="bold">★ ELECTRONICA &amp; SIMULACION (QUCS-S / NGSPICE)</text>
+  <text x="488" y="305" fill="#c9d1d9" font-family="monospace" font-size="11">Modelado de circuitos y automatizacion con Python.</text>
 
-  <!-- Trofeo 3 -->
-  <polygon points="495,161 510,169 510,186 495,194 480,186 480,169" fill="#00ff66" fill-opacity="0.2" stroke="#00ff66" stroke-width="1.5"/>
-  <text x="490" y="182" fill="#00ff66" font-family="monospace" font-size="13" font-weight="bold">03</text>
-  <text x="525" y="175" fill="#00ff66" font-family="monospace" font-size="13" font-weight="bold">ARQUITECTO DE SISTEMAS</text>
-  <text x="525" y="191" fill="#c9d1d9" font-family="monospace" font-size="11">Certificaciones completadas en multiples lenguajes.</text>
+  <text x="473" y="328" fill="#00f0ff" font-family="monospace" font-size="12" font-weight="bold">★ INGENIERIA DE SONIDO &amp; AUDIO DIGITAL</text>
+  <text x="488" y="345" fill="#c9d1d9" font-family="monospace" font-size="11">Procesamiento de senal, acustica y sistemas embebidos.</text>
 
-  <!-- Trofeo 4 -->
-  <polygon points="495,214 510,222 510,239 495,247 480,239 480,222" fill="#bd00ff" fill-opacity="0.2" stroke="#bd00ff" stroke-width="1.5"/>
-  <text x="490" y="235" fill="#bd00ff" font-family="monospace" font-size="13" font-weight="bold">04</text>
-  <text x="525" y="228" fill="#bd00ff" font-family="monospace" font-size="13" font-weight="bold">HARDWARE &amp; SIMULACION LAB</text>
-  <text x="525" y="244" fill="#c9d1d9" font-family="monospace" font-size="11">Integracion de codigo con circuitos Qucs-S/Ngspice.</text>
+  <text x="473" y="368" fill="#ff0055" font-family="monospace" font-size="12" font-weight="bold">★ POLIGLOTA DE CODIGO (ID SOLOLEARN: 10438625)</text>
+  <text x="488" y="385" fill="#c9d1d9" font-family="monospace" font-size="11">13 lenguajes distintos y 5 rutas profesionales superadas.</text>
+
+  <text x="473" y="404" fill="#00ff66" font-family="monospace" font-size="10.5">&gt; SINCRONIZACION DE HARDWARE Y SOFTWARE AL 100%</text>
 </svg>

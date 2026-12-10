@@ -13,7 +13,7 @@
 
 ### `> INICIANDO CONEXIÓN CON LA RED... [OK]`
 ```text
-[SISTEMA]: Accediendo a los registros neuronales del usuario...
+[SISTEMA]: Accediendo a los registros neuronales del usuario ID: 10438625...
 [ESTADO]:  Implantes cibernéticos de aprendizaje activos.
 [OBJETIVO]: Compilación de protocolos, lenguajes y certificaciones obtenidas en SoloLearn.
 ```
@@ -73,7 +73,7 @@
 ### `// ENLACE DIRECTO AL PERFIL DE DATOS`
 
 <div align="center">
-  <a href="[https://sololearn.com](https://www.sololearn.com/es/profile/10438625)" target="_blank">
+  <a href="https://www.sololearn.com/es/profile/10438625" target="_blank">
     <img src="https://shields.io" height="40"/>
   </a>
 </div>

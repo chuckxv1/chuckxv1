@@ -1,0 +1,70 @@
+<svg width="900" height="290" viewBox="0 0 900 290" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="panelBg" x1="0" y1="0" x2="900" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090a0f"/>
+      <stop offset="100%" stop-color="#0f121a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="290" rx="8" fill="url(#panelBg)" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- COLUMNA IZQUIERDA: DIAGNÓSTICO DE HABILIDADES TÉCNICAS -->
+  <polygon points="20,15 430,15 445,30 445,275 20,275" fill="#0d1117" stroke="#00f0ff" stroke-width="1.5"/>
+  <rect x="20" y="15" width="410" height="26" fill="#00f0ff" fill-opacity="0.15"/>
+  <text x="35" y="33" fill="#00f0ff" font-family="monospace" font-size="13" font-weight="bold">// RIPPERDOC_DIAGNOSTICS: SKILL_MATRIX</text>
+
+  <!-- Barra 1: Electrónica & Simulación (Qucs-S / Ngspice) -->
+  <text x="35" y="68" fill="#ffffff" font-family="monospace" font-size="12">ELECTRONICA &amp; SIMULACION (QUCS/SPICE)</text>
+  <text x="385" y="68" fill="#fcee0a" font-family="monospace" font-size="12" font-weight="bold">98%</text>
+  <rect x="35" y="76" width="390" height="10" fill="#161b22" stroke="#30363d"/>
+  <rect x="37" y="78" width="378" height="6" fill="#fcee0a"/>
+
+  <!-- Barra 2: Ingeniería de Sonido & DSP -->
+  <text x="35" y="113" fill="#ffffff" font-family="monospace" font-size="12">INGENIERIA DE SONIDO &amp; SISTEMAS AUDIO</text>
+  <text x="385" y="113" fill="#00f0ff" font-family="monospace" font-size="12" font-weight="bold">95%</text>
+  <rect x="35" y="121" width="390" height="10" fill="#161b22" stroke="#30363d"/>
+  <rect x="37" y="123" width="365" height="6" fill="#00f0ff"/>
+
+  <!-- Barra 3: Python & Scripting -->
+  <text x="35" y="158" fill="#ffffff" font-family="monospace" font-size="12">PYTHON CORE &amp; AUTOMATIZACION</text>
+  <text x="385" y="158" fill="#ff0055" font-family="monospace" font-size="12" font-weight="bold">88%</text>
+  <rect x="35" y="166" width="390" height="10" fill="#161b22" stroke="#30363d"/>
+  <rect x="37" y="168" width="340" height="6" fill="#ff0055"/>
+
+  <!-- Barra 4: C++ / Microcontroladores / Web -->
+  <text x="35" y="203" fill="#ffffff" font-family="monospace" font-size="12">C++ / JAVASCRIPT / SQL / HTML5</text>
+  <text x="385" y="203" fill="#00ff66" font-family="monospace" font-size="12" font-weight="bold">82%</text>
+  <rect x="35" y="211" width="390" height="10" fill="#161b22" stroke="#30363d"/>
+  <rect x="37" y="213" width="315" height="6" fill="#00ff66"/>
+
+  <text x="35" y="253" fill="#8b949e" font-family="monospace" font-size="11">&gt; ESTADO NEURONAL: SIN SOBRECARGA TERMICA [OK]</text>
+
+  <!-- COLUMNA DERECHA: LOGROS SOLOLEARN -->
+  <polygon points="465,15 880,15 880,260 865,275 465,275" fill="#0d1117" stroke="#ff0055" stroke-width="1.5"/>
+  <rect x="465" y="15" width="415" height="26" fill="#ff0055" fill-opacity="0.15"/>
+  <text x="480" y="33" fill="#ff0055" font-family="monospace" font-size="13" font-weight="bold">// SOLOLEARN_TROPHIES [ID: 10438625]</text>
+
+  <!-- Trofeo 1 -->
+  <polygon points="495,55 510,63 510,80 495,88 480,80 480,63" fill="#fcee0a" fill-opacity="0.2" stroke="#fcee0a" stroke-width="1.5"/>
+  <text x="490" y="76" fill="#fcee0a" font-family="monospace" font-size="13" font-weight="bold">01</text>
+  <text x="525" y="69" fill="#fcee0a" font-family="monospace" font-size="13" font-weight="bold">RACHA DE CONEXION ACTIVA</text>
+  <text x="525" y="85" fill="#c9d1d9" font-family="monospace" font-size="11">Entrenamiento diario continuo sin desconexion.</text>
+
+  <!-- Trofeo 2 -->
+  <polygon points="495,108 510,116 510,133 495,141 480,133 480,116" fill="#00f0ff" fill-opacity="0.2" stroke="#00f0ff" stroke-width="1.5"/>
+  <text x="490" y="129" fill="#00f0ff" font-family="monospace" font-size="13" font-weight="bold">02</text>
+  <text x="525" y="122" fill="#00f0ff" font-family="monospace" font-size="13" font-weight="bold">CAZADOR DE BUGS (CODE COACH)</text>
+  <text x="525" y="138" fill="#c9d1d9" font-family="monospace" font-size="11">Resolucion de algoritmos y desafios logicos.</text>
+
+  <!-- Trofeo 3 -->
+  <polygon points="495,161 510,169 510,186 495,194 480,186 480,169" fill="#00ff66" fill-opacity="0.2" stroke="#00ff66" stroke-width="1.5"/>
+  <text x="490" y="182" fill="#00ff66" font-family="monospace" font-size="13" font-weight="bold">03</text>
+  <text x="525" y="175" fill="#00ff66" font-family="monospace" font-size="13" font-weight="bold">ARQUITECTO DE SISTEMAS</text>
+  <text x="525" y="191" fill="#c9d1d9" font-family="monospace" font-size="11">Certificaciones completadas en multiples lenguajes.</text>
+
+  <!-- Trofeo 4 -->
+  <polygon points="495,214 510,222 510,239 495,247 480,239 480,222" fill="#bd00ff" fill-opacity="0.2" stroke="#bd00ff" stroke-width="1.5"/>
+  <text x="490" y="235" fill="#bd00ff" font-family="monospace" font-size="13" font-weight="bold">04</text>
+  <text x="525" y="228" fill="#bd00ff" font-family="monospace" font-size="13" font-weight="bold">HARDWARE &amp; SIMULACION LAB</text>
+  <text x="525" y="244" fill="#c9d1d9" font-family="monospace" font-size="11">Integracion de codigo con circuitos Qucs-S/Ngspice.</text>
+</svg>

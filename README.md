@@ -1,19 +1,15 @@
-<!-- CABECERA ESTILO TERMINAL CYBERPUNK 2020 -->
-<div align="center">
-  <img src="https://vercel.app" width="100%"/>
-</div>
+# ⚡ NETRUNNER PROFILE // CHUCKXV1
+**`SOLOLEARN DATA VAULT // NIGHT CITY NODE`**
 
-<p align="center">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+![SYSTEM](https://shields.io)
+![ROLE](https://shields.io)
+![PLATFORM](https://shields.io)
 
 ---
 
 ### `> INICIANDO CONEXIÓN CON LA RED... [OK]`
 ```text
-[SISTEMA]: Accediendo a los registros neuronales del usuario ID: 10438625...
+[SISTEMA]: Accediendo a los registros neuronales del usuario chuckxv1 (ID: 10438625)...
 [ESTADO]:  Implantes cibernéticos de aprendizaje activos.
 [OBJETIVO]: Compilación de protocolos, lenguajes y certificaciones obtenidas en SoloLearn.
 ```
@@ -22,42 +18,14 @@
 
 ### `// MÓDULOS DE SOFTWARE INSTALADOS (CURSOS COMPLETADOS)`
 
-<table>
-  <tr>
-    <td align="center" width="160">
-      <img src="https://shields.io" /><br>
-      <sub><b>[100% COMPILADO]</b></sub><br>
-      <sub><code>DATA_MINING_V1</code></sub>
-    </td>
-    <td align="center" width="160">
-      <img src="https://shields.io" /><br>
-      <sub><b>[100% COMPILADO]</b></sub><br>
-      <sub><code>NET_SCRIPTING</code></sub>
-    </td>
-    <td align="center" width="160">
-      <img src="https://shields.io" /><br>
-      <sub><b>[100% COMPILADO]</b></sub><br>
-      <sub><code>CYBERWARE_LOW_LVL</code></sub>
-    </td>
-    <td align="center" width="160">
-      <img src="https://shields.io" /><br>
-      <sub><b>[100% COMPILADO]</b></sub><br>
-      <sub><code>CORP_VAULT_ACCESS</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="160">
-      <img src="https://shields.io" /><br>
-      <sub><b>[100% COMPILADO]</b></sub><br>
-      <sub><code>HUD_INTERFACE</code></sub>
-    </td>
-    <td align="center" width="160">
-      <img src="https://shields.io" /><br>
-      <sub><b>[CARGANDO 65%]</b></sub><br>
-      <sub><code>NEXT_UPGRADE...</code></sub>
-    </td>
-  </tr>
-</table>
+| Módulo / Lenguaje | Estado | Protocolo |
+| :--- | :---: | :--- |
+| ![Python](https://shields.io) | **`[100% COMPILADO]`** | `DATA_MINING_V1` |
+| ![JavaScript](https://shields.io) | **`[100% COMPILADO]`** | `NET_SCRIPTING` |
+| ![C++](https://shields.io) | **`[100% COMPILADO]`** | `CYBERWARE_LOW_LVL` |
+| ![SQL](https://shields.io) | **`[100% COMPILADO]`** | `CORP_VAULT_ACCESS` |
+| ![HTML5](https://shields.io) | **`[100% COMPILADO]`** | `HUD_INTERFACE` |
+| ![Progreso](https://shields.io) | **`[CARGANDO 65%]`** | `NEXT_UPGRADE...` |
 
 ---
 
@@ -72,15 +40,7 @@
 
 ### `// ENLACE DIRECTO AL PERFIL DE DATOS`
 
-<div align="center">
-  <a href="https://www.sololearn.com/es/profile/10438625" target="_blank">
-    <img src="https://shields.io" height="40"/>
-  </a>
-</div>
+[![SoloLearn Profile](https://shields.io)](https://www.sololearn.com/es/profile/10438625)
 
-<br>
-
-<div align="center">
-  <img src="https://vercel.app" width="100%"/>
-  <sub><code>[FIN DE LA TRANSMISIÓN // CONEXIÓN SEGURA ESTABLECIDA]</code></sub>
-</div>
+---
+`[FIN DE LA TRANSMISIÓN // CONEXIÓN SEGURA ESTABLECIDA]`

@@ -1,0 +1,77 @@
+<svg width="900" height="320" viewBox="0 0 900 320" fill="none" xmlns="http://w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090a0f"/>
+      <stop offset="50%" stop-color="#140c1c"/>
+      <stop offset="100%" stop-color="#071318"/>
+    </linearGradient>
+
+    <linearGradient id="neonBorder" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="50%" stop-color="#ff0055"/>
+      <stop offset="100%" stop-color="#fcee0a"/>
+    </linearGradient>
+
+    <pattern id="cyberGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#00f0ff" stroke-width="0.6" stroke-opacity="0.15"/>
+    </pattern>
+
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#000000" stroke-width="2" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="320" rx="8" fill="url(#bgGrad)"/>
+  <rect width="900" height="320" rx="8" fill="url(#cyberGrid)"/>
+
+  <polygon points="20,10 860,10 890,40 890,295 865,310 40,310 10,280 10,25" fill="none" stroke="url(#neonBorder)" stroke-width="2.5"/>
+  <polygon points="10,10 35,10 10,35" fill="#00f0ff"/>
+  <polygon points="890,310 865,310 890,285" fill="#fcee0a"/>
+
+  <rect x="30" y="24" width="230" height="22" fill="#ff0055" fill-opacity="0.2" stroke="#ff0055" stroke-width="1"/>
+  <text x="40" y="39" fill="#ff0055" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="1.5">SYSTEM // NETRUNNER_OS</text>
+  <text x="640" y="39" fill="#00f0ff" font-family="monospace" font-size="12" letter-spacing="1">NODE: PONFERRADA_04 [ONLINE]</text>
+
+  <line x1="30" y1="56" x2="870" y2="56" stroke="#00f0ff" stroke-width="1" stroke-opacity="0.4"/>
+
+  <text x="43" y="118" fill="#ff0055" font-family="monospace" font-size="52" font-weight="bold" letter-spacing="4" opacity="0.7">CHUCKXV1</text>
+  <text x="40" y="115" fill="#fcee0a" font-family="monospace" font-size="52" font-weight="bold" letter-spacing="4">CHUCKXV1</text>
+
+  <rect x="40" y="130" width="490" height="26" fill="#fcee0a"/>
+  <text x="50" y="148" fill="#090a0f" font-family="monospace" font-size="14" font-weight="bold" letter-spacing="1">TEC. SUPERIOR ELECTRONICA Y SONIDO // CODE RUNNER</text>
+
+  <rect x="580" y="75" width="280" height="115" fill="#0d1117" fill-opacity="0.85" stroke="#00f0ff" stroke-width="1.5"/>
+  <rect x="580" y="75" width="280" height="24" fill="#00f0ff" fill-opacity="0.2"/>
+  <text x="592" y="91" fill="#00f0ff" font-family="monospace" font-size="12" font-weight="bold">SOLOLEARN_DATA_VAULT</text>
+  
+  <text x="595" y="118" fill="#ffffff" font-family="monospace" font-size="13">USER_ID : <tspan fill="#fcee0a" font-weight="bold">10438625</tspan></text>
+  <text x="595" y="140" fill="#ffffff" font-family="monospace" font-size="13">STATUS  : <tspan fill="#00ff66" font-weight="bold">SINCRONIZADO</tspan></text>
+  <text x="595" y="162" fill="#ffffff" font-family="monospace" font-size="13">IMPLANTE: <tspan fill="#ff0055" font-weight="bold">CYBERWARE_V2.0</tspan></text>
+
+  <text x="40" y="195" fill="#00f0ff" font-family="monospace" font-size="13" font-weight="bold" letter-spacing="1">// MODULOS DE SOFTWARE INSTALADOS:</text>
+
+  <rect x="40" y="208" width="120" height="30" rx="3" fill="#0d1117" stroke="#fcee0a" stroke-width="1.5"/>
+  <text x="65" y="228" fill="#fcee0a" font-family="monospace" font-size="13" font-weight="bold">PYTHON</text>
+
+  <rect x="175" y="208" width="140" height="30" rx="3" fill="#0d1117" stroke="#00f0ff" stroke-width="1.5"/>
+  <text x="195" y="228" fill="#00f0ff" font-family="monospace" font-size="13" font-weight="bold">JAVASCRIPT</text>
+
+  <rect x="330" y="208" width="100" height="30" rx="3" fill="#0d1117" stroke="#ff0055" stroke-width="1.5"/>
+  <text x="362" y="228" fill="#ff0055" font-family="monospace" font-size="13" font-weight="bold">C++</text>
+
+  <rect x="445" y="208" width="100" height="30" rx="3" fill="#0d1117" stroke="#00ff66" stroke-width="1.5"/>
+  <text x="478" y="228" fill="#00ff66" font-family="monospace" font-size="13" font-weight="bold">SQL</text>
+
+  <rect x="560" y="208" width="140" height="30" rx="3" fill="#0d1117" stroke="#bd00ff" stroke-width="1.5"/>
+  <text x="582" y="228" fill="#bd00ff" font-family="monospace" font-size="13" font-weight="bold">HTML5/CSS3</text>
+
+  <rect x="715" y="208" width="145" height="30" rx="3" fill="#0d1117" stroke="#00f0ff" stroke-width="1.5"/>
+  <text x="735" y="228" fill="#00f0ff" font-family="monospace" font-size="13" font-weight="bold">HARDWARE</text>
+
+  <text x="40" y="268" fill="#8b949e" font-family="monospace" font-size="11">COMPILACION NEURONAL DE CURSOS Y LOGROS:</text>
+  <rect x="40" y="276" width="820" height="12" rx="2" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <rect x="42" y="278" width="680" height="8" rx="1" fill="url(#neonBorder)"/>
+
+  <rect width="900" height="320" rx="8" fill="url(#scanlines)" pointer-events="none"/>
+</svg>
+

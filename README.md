@@ -1,12 +1,12 @@
-![Perfil Netrunner](./cyberpunk-banner.svg)
+![Perfil Netrunner](./cyberpunk-banner.svg?v=3)
 
-![Osciloscopio](./oscilloscope-divider.svg)
+![Espectrograma Matrix](./oscilloscope-divider.svg?v=3)
 
-![Diagnóstico Cyberware](./cyberware-stats.svg)
+![Diagnóstico Cyberware](./cyberware-stats.svg?v=3)
 
-![Osciloscopio](./oscilloscope-divider.svg)
+![Espectrograma Matrix](./oscilloscope-divider.svg?v=3)
 
 ```diff
-+ [CONEXIÓN DIRECTA]: Perfil verificado en SoloLearn -> ID: 10438625
++ [CONEXIÓN DIRECTA]: Perfil verificado en SoloLearn -> ID: 10438625 (42 Certificados)
 ! [PROYECTO DESTACADO]: QucsSim_Lab // Banco de pruebas interactivas para Qucs-S y Ngspice
 ```

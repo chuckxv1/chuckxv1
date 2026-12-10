@@ -1,9 +1,9 @@
 <svg width="900" height="320" viewBox="0 0 900 320" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090a0f"/>
-      <stop offset="50%" stop-color="#140c1c"/>
-      <stop offset="100%" stop-color="#071318"/>
+      <stop offset="0%" stop-color="#07080c"/>
+      <stop offset="50%" stop-color="#14091f"/>
+      <stop offset="100%" stop-color="#05131a"/>
     </linearGradient>
 
     <linearGradient id="neonBorder" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
@@ -11,36 +11,52 @@
       <stop offset="50%" stop-color="#ff0055"/>
       <stop offset="100%" stop-color="#fcee0a"/>
     </linearGradient>
+
+    <linearGradient id="laserGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0.35"/>
+    </linearGradient>
   </defs>
 
   <rect width="900" height="320" rx="8" fill="url(#bgGrad)"/>
 
-  <line x1="0" y1="80" x2="900" y2="80" stroke="#00f0ff" stroke-width="0.5" stroke-opacity="0.15"/>
-  <line x1="0" y1="160" x2="900" y2="160" stroke="#00f0ff" stroke-width="0.5" stroke-opacity="0.15"/>
-  <line x1="0" y1="240" x2="900" y2="240" stroke="#00f0ff" stroke-width="0.5" stroke-opacity="0.15"/>
-  <line x1="225" y1="0" x2="225" y2="320" stroke="#00f0ff" stroke-width="0.5" stroke-opacity="0.15"/>
-  <line x1="450" y1="0" x2="450" y2="320" stroke="#00f0ff" stroke-width="0.5" stroke-opacity="0.15"/>
-  <line x1="675" y1="0" x2="675" y2="320" stroke="#00f0ff" stroke-width="0.5" stroke-opacity="0.15"/>
+  <line x1="0" y1="80" x2="900" y2="80" stroke="#00f0ff" stroke-width="0.5" stroke-opacity="0.12"/>
+  <line x1="0" y1="160" x2="900" y2="160" stroke="#00f0ff" stroke-width="0.5" stroke-opacity="0.12"/>
+  <line x1="0" y1="240" x2="900" y2="240" stroke="#00f0ff" stroke-width="0.5" stroke-opacity="0.12"/>
+  <line x1="225" y1="0" x2="225" y2="320" stroke="#00f0ff" stroke-width="0.5" stroke-opacity="0.12"/>
+  <line x1="450" y1="0" x2="450" y2="320" stroke="#00f0ff" stroke-width="0.5" stroke-opacity="0.12"/>
+  <line x1="675" y1="0" x2="675" y2="320" stroke="#00f0ff" stroke-width="0.5" stroke-opacity="0.12"/>
 
   <polygon points="20,10 860,10 890,40 890,295 865,310 40,310 10,280 10,25" fill="none" stroke="url(#neonBorder)" stroke-width="2.5"/>
   <polygon points="10,10 35,10 10,35" fill="#00f0ff"/>
   <polygon points="890,310 865,310 890,285" fill="#fcee0a"/>
 
-  <rect x="30" y="24" width="230" height="22" fill="#ff0055" fill-opacity="0.2" stroke="#ff0055" stroke-width="1"/>
-  <text x="40" y="39" fill="#ff0055" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="1.5">SYSTEM // NETRUNNER_OS</text>
-  <text x="640" y="39" fill="#00f0ff" font-family="monospace" font-size="12" letter-spacing="1">NODE: PONFERRADA_04 [ONLINE]</text>
+  <rect x="30" y="24" width="245" height="22" fill="#ff0055" fill-opacity="0.2" stroke="#ff0055" stroke-width="1"/>
+  <circle cx="43" cy="35" r="4" fill="#ff0055">
+    <animate attributeName="opacity" values="1;0.1;1" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="55" y="39" fill="#ff0055" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="1.5">SYSTEM // NETRUNNER_OS</text>
+  
+  <text x="630" y="39" fill="#00f0ff" font-family="monospace" font-size="12" letter-spacing="1">NODE: PONFERRADA_04 [ONLINE]</text>
 
   <line x1="30" y1="56" x2="870" y2="56" stroke="#00f0ff" stroke-width="1" stroke-opacity="0.4"/>
 
-  <text x="43" y="118" fill="#ff0055" font-family="monospace" font-size="52" font-weight="bold" letter-spacing="4" opacity="0.7">CHUCKXV1</text>
-  <text x="40" y="115" fill="#fcee0a" font-family="monospace" font-size="52" font-weight="bold" letter-spacing="4">CHUCKXV1</text>
+  <text x="44" y="118" fill="#ff0055" font-family="monospace" font-size="54" font-weight="bold" letter-spacing="4" opacity="0.8">
+    CHUCKXV1
+    <animate attributeName="x" values="44;47;42;44" dur="3s" repeatCount="indefinite"/>
+  </text>
+  <text x="38" y="113" fill="#00f0ff" font-family="monospace" font-size="54" font-weight="bold" letter-spacing="4" opacity="0.6">
+    CHUCKXV1
+    <animate attributeName="x" values="38;35;40;38" dur="2.5s" repeatCount="indefinite"/>
+  </text>
+  <text x="40" y="115" fill="#fcee0a" font-family="monospace" font-size="54" font-weight="bold" letter-spacing="4">CHUCKXV1</text>
 
-  <rect x="40" y="130" width="490" height="26" fill="#fcee0a"/>
+  <rect x="40" y="130" width="500" height="26" fill="#fcee0a"/>
   <text x="50" y="148" fill="#090a0f" font-family="monospace" font-size="14" font-weight="bold" letter-spacing="1">TEC. SUPERIOR ELECTRONICA Y SONIDO // CODE RUNNER</text>
 
-  <rect x="580" y="75" width="280" height="115" fill="#0d1117" fill-opacity="0.85" stroke="#00f0ff" stroke-width="1.5"/>
+  <rect x="580" y="75" width="280" height="115" fill="#0d1117" fill-opacity="0.9" stroke="#00f0ff" stroke-width="1.5"/>
   <rect x="580" y="75" width="280" height="24" fill="#00f0ff" fill-opacity="0.2"/>
-  <text x="592" y="91" fill="#00f0ff" font-family="monospace" font-size="12" font-weight="bold">SOLOLEARN_DATA_VAULT</text>
+  <text x="592" y="91" fill="#00f0ff" font-family="monospace" font-size="12" font-weight="bold">&gt; SOLOLEARN_DATA_VAULT</text>
   
   <text x="595" y="118" fill="#ffffff" font-family="monospace" font-size="13">USER_ID : <tspan fill="#fcee0a" font-weight="bold">10438625</tspan></text>
   <text x="595" y="140" fill="#ffffff" font-family="monospace" font-size="13">STATUS  : <tspan fill="#00ff66" font-weight="bold">SINCRONIZADO</tspan></text>
@@ -68,6 +84,15 @@
 
   <text x="40" y="268" fill="#8b949e" font-family="monospace" font-size="11">COMPILACION NEURONAL DE CURSOS Y LOGROS:</text>
   <rect x="40" y="276" width="820" height="12" rx="2" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-  <rect x="42" y="278" width="680" height="8" rx="1" fill="url(#neonBorder)"/>
-</svg>
+  <rect x="42" y="278" width="680" height="8" rx="1" fill="url(#neonBorder)">
+    <animate attributeName="width" values="50;740;680" dur="2.5s" fill="freeze"/>
+  </rect>
 
+  <rect x="12" y="10" width="876" height="25" fill="url(#laserGrad)">
+    <animate attributeName="y" values="10;280;10" dur="5s" repeatCount="indefinite"/>
+  </rect>
+  <line x1="12" y1="35" x2="888" y2="35" stroke="#00f0ff" stroke-width="1.5" stroke-opacity="0.8">
+    <animate attributeName="y1" values="35;305;35" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="y2" values="35;305;35" dur="5s" repeatCount="indefinite"/>
+  </line>
+</svg>

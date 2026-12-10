@@ -1,0 +1,11 @@
+<svg width="900" height="45" viewBox="0 0 900 45" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="45" fill="#090a0f" rx="4"/>
+  <line x1="0" y1="22.5" x2="900" y2="22.5" stroke="#00f0ff" stroke-width="0.8" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+  
+  <polyline points="0,22.5 180,22.5 195,8 210,37 225,5 240,40 255,15 265,22.5 420,22.5 435,10 450,35 465,12 475,22.5 680,22.5 695,6 710,39 725,14 735,22.5 900,22.5" 
+            fill="none" stroke="#ff0055" stroke-width="2"/>
+
+  <circle cx="0" cy="22.5" r="4" fill="#fcee0a">
+    <animate attributeName="cx" values="0;900" dur="3s" repeatCount="indefinite"/>
+  </circle>
+</svg>

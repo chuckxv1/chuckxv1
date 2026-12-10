@@ -1,4 +1,5 @@
-![Perfil Netrunner](cyberpunk-banner.svg)
+![Perfil Netrunner](./cyberpunk-banner.svg)
+
 
 ### `// LOGROS Y CERTIFICACIONES EN LA RED (SOLOLEARN ID: 10438625)`
 

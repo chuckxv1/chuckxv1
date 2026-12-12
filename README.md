@@ -7,6 +7,6 @@
 ![Espectrograma Matrix](./oscilloscope-divider.svg?v=4)
 
 ```diff
-+ [CONEXIÓN DIRECTA]: Perfil verificado en SoloLearn -> ID: 10438625 (42 Certificados)
-! [PROYECTO DESTACADO]: QucsSim_Lab // Banco de pruebas interactivas para Qucs-S y Ngspice
+![CONEXIÓN DIRECTA]: Perfil verificado en SoloLearn -> ID: 10438625 (42 Certificados)
+![PROYECTO DESTACADO]: QucsSim_Lab // Banco de pruebas interactivas para Qucs-S y Ngspice
 ```
